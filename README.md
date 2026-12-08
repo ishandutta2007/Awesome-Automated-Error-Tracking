@@ -1,4 +1,4 @@
-# Awesome-Automated-Error-Tracking
+![Awesome Automated Error Tracking Banner](assets/banner.svg)
 
 # Awesome-Automated-Error-Tracking
 
@@ -175,3 +175,20 @@ Open-source **error tracking servers**, **self-hosted Sentry alternatives**, **O
 - **[Bugsink](https://github.com/bugsink/bugsink)** [![GitHub stars](https://img.shields.io/github/stars/bugsink/bugsink?style=social&color=white)](https://github.com/bugsink/bugsink/stargazers) — Lightweight, self-hosted, Sentry-SDK-compatible error tracking server designed for simplicity and minimal operational overhead.
 - **[Chromium Crashpad](https://github.com/chromium/crashpad)** [![GitHub stars](https://img.shields.io/github/stars/chromium/crashpad?style=social&color=white)](https://github.com/chromium/crashpad/stargazers) — Modern out-of-process crash-reporting client and minidump handler successor to Breakpad for native C++ applications.
 - **[GlitchTip](https://github.com/glitchtip/glitchtip)** [![GitHub stars](https://img.shields.io/github/stars/glitchtip/glitchtip?style=social&color=white)](https://github.com/glitchtip/glitchtip/stargazers) — Simple, open-source, Sentry-compatible error tracking, uptime monitoring, and performance tracking platform (GitHub mirror).
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Automated-Error-Tracking&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Automated-Error-Tracking&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Automated Error Tracking**! 🙏 If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute new tools, benchmarks, or updates
+- 📢 **Share** it with your engineering team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance and research!
